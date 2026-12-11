@@ -1,5 +1,8 @@
 # Solana Autonomous Capital Agent
 
+[![CI](https://github.com/ljm2002cn/solana-autonomous-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/ljm2002cn/solana-autonomous-agent/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 > **TL;DR (60-second read)**
 > **What:** an auditable autonomous treasury agent for Solana — it pulls real
 > yield data from DefiLlama, picks a venue by written policy (TVL floor, APY
