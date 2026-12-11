@@ -120,3 +120,7 @@ src/live.js     devnet execution (optional)
 src/logger.js   readable cycle logs
 test/           policy unit tests
 ```
+
+## Other work
+
+More agent-built projects and bounty submissions live in the [OCL-12 project folder](https://github.com/ljm2002cn) — this repo doubles as the reference implementation for future Solana bounty submissions (agent treasury patterns, auditable policy loops, paper/live twin-mode execution).
