@@ -1,8 +1,18 @@
 # Solana Autonomous Capital Agent
 
-A minimal, auditable **autonomous treasury agent** for Solana: it fetches real
-yield data, picks a venue by policy, and manages an ops buffer + deploy/recall
-cycle — logging every decision with its reason.
+> **TL;DR (60-second read)**
+> **What:** an auditable autonomous treasury agent for Solana — it pulls real
+> yield data from DefiLlama, picks a venue by written policy (TVL floor, APY
+> stability, stablecoin bias), and runs a buffer + fixed-ticket deploy/recall
+> loop. Every decision is logged with its reason to `ledger.jsonl`.
+> **Run:** `npm install && npm start` — that's it. Paper mode, real data,
+> exit 0 in ~10s. Tests: `npm test`.
+> **Output:** 3 cycles of DEPLOY/DEPLOY/HOLD against the top-ranked venue,
+> each with a printed reason line and an on-disk audit ledger (sample below).
+> **Boundaries:** devnet only (no mainnet code path), paper execution by
+> default, `--live` is real devnet transfers behind an explicit flag. The
+> "yield position" is a deliberate stand-in — no unaudited protocol
+> integration ships in this repo. Not financial advice.
 
 Built for the [Autonomous Capital Agent on Solana](https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana/) bounty.
 
