@@ -16,6 +16,8 @@
 
 Built for the [Autonomous Capital Agent on Solana](https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana/) bounty.
 
+**[See the full demo transcript →](docs/demo.md)**
+
 ## Run the demo
 
 ```bash

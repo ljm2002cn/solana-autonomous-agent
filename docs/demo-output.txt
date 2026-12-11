@@ -1,0 +1,25 @@
+
+> solana-autonomous-agent@1.0.0 start
+> node src/index.js
+
+[16:20:58] ℹ️  mode=paper cycles=3 buffer=2 SOL ticket=3 SOL rpc=https://solana-devnet.api.onfinality.io/public
+[16:20:58] ℹ️  fetching Solana yield venues from DefiLlama…
+[16:21:07] ℹ️  qualified venues: 122 (chain=Solana, single exposure, TVL>$3M)
+[16:21:07] ℹ️  selected venue: unitas-usdu/SUSDU — APY 17.13%, TVL $4M
+         └─ reason: score-based pick: apy 17.13 vs 30d-mean 11.93 (jump 1.44x), prediction=Down, stablecoin=true
+[16:21:07] ▶ cycle 1: free=10.000 SOL deployed=0.000 SOL → DEPLOY
+         └─ reason: surplus 8.000 SOL above buffer — deploy 3.000 SOL into yield position
+[16:21:07] ℹ️  paper DEPLOY 3.000 SOL → unitas-usdu/SUSDU @17.13% — ok
+[16:21:07] ▶ cycle 2: free=7.000 SOL deployed=3.000 SOL → DEPLOY
+         └─ reason: surplus 5.000 SOL above buffer — deploy 3.000 SOL into yield position
+[16:21:07] ℹ️  paper DEPLOY 3.000 SOL → unitas-usdu/SUSDU @17.13% — ok
+[16:21:08] ▶ cycle 3: free=4.000 SOL deployed=6.000 SOL → HOLD
+         └─ reason: surplus 2.000 < ticket 3 — accumulate before deploying
+[16:21:08] ℹ️  HOLD — nothing to do this cycle
+──────── summary ────────
+  mode       paper
+  venue      unitas-usdu/SUSDU
+  agent      4.000 SOL
+  vault      6.000 SOL
+  deployed   6.000 SOL
+paper ledger written to ledger.jsonl
